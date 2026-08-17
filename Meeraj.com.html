@@ -1,0 +1,827 @@
+<html>
+    <head>
+        <meta http-equiv="#" content="1;">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <title>meerajinstitute.edu</title>
+        <style>
+            body{
+                margin:0 0 0 0;
+                background-color: white;
+            }
+            header{
+                background-color: rgb(14, 14, 41);
+                display: flex;
+                color: white;
+                align-items: center;
+                margin: 0 0 0 0;
+                height:40px;
+            }
+            .a button{
+                display: flex;
+                background-color: white;
+                border: none;
+                border-radius: 3px;
+                cursor: pointer;
+                margin-top: 10px;
+                margin-left: 40px;
+            }
+             .a button:hover{
+                background-color: yellow;
+                color: black;
+                transition: all 0.5s ease;
+                box-shadow: 2px 2px #000000aa;
+                transform: scale(1.2);
+             }
+            .a{
+                margin: 0 0 0 0;
+                display: flex;
+                background-color: white;
+                align-items: center;
+            }
+            .b{
+                background: yellow;
+                height:30px;
+                display:flex;
+                justify-content:center;
+                align-items:center;
+                position:relative;
+            }
+
+            .b button{
+                position:absolute;
+                right:10px;
+                border:none;
+                background:none;
+                cursor:pointer;
+            }
+            
+            .b button:hover{
+                color:red;
+            }
+            .c{
+                margin: 0 0 0 0;
+                background: url('file:///C:/Users/MEERAJ/Downloads/ChatGPT%20Image%20Jul%2020,%202026,%2008_07_15%20AM.png');
+                height:40%;
+                object-fit: cover;
+                margin-top: 0;
+            }
+            .c button{
+                background-color: #fffb05;
+                color: black;
+                border: none;
+                border-radius: 5px;
+                margin-left: 4em;
+                margin-right: -3em;
+                cursor: pointer;
+                height: 30px;
+
+            }
+            .c button:last-child{
+                background-color: transparent;
+                color: white;
+                border: 2px white solid;
+                border-radius: 3px;
+                height: 30px;
+            }
+            .c button:hover{
+                box-shadow: 2px 2px #000000b2;
+                transition: all 0.5s ease;
+                transform: scale(1.3);
+            }
+            .d {
+                display: flex;
+                margin-left: 40px;
+                align-items: center;
+            }
+            .e{
+                border: 1px solid rgba(0, 0, 0, 0.371);
+                border-radius: 2px 2px 2px 2px;
+                margin-left: 50px;
+            }
+            .e img:hover{
+                transition: all 0.5s ease;
+                transform: scale(1.3);
+                box-shadow: 2px 2px 2px 2px rgb(57, 57, 57);
+            }
+            .g{
+                display: flex;
+                margin-left: 20px;
+                align-items: center;
+                width: 90px;
+                height: auto;
+                margin-bottom: 30px;
+                margin-top: 30px;
+            }
+            .f{
+                width: 230px;
+                border: 1px solid #ccc;
+                padding: 15px;
+                text-align: center;
+                background: #f9f9f9;
+                margin-left: 20px;
+            }
+            .f p{
+                font-size: 16px;
+                color: #373737;
+                line-height: 1.5;
+                margin: 15px 0;
+            }
+            .f button{
+                height:  2em;
+                width: 8em;
+                border: none;
+                border-radius: 3px 3px 3px 3px;
+                overflow: hidden;
+                background-color: rgb(255, 179, 0);
+                color: black;
+                font-family: arial,sans-serif;
+                cursor: pointer;
+            }
+            .f button:hover{
+                transition: all 0.5s ease;
+                transform: scale(1.5);
+                box-shadow: 2px 2px 2px 2px rgba(35, 35, 35, 0.649);
+            }
+            .h{
+                display: flex;
+            }
+            .h img{
+                display: flex;
+                height: 15em;
+                width: 40em;
+                margin-left: 5em;
+                margin-top: 3em;
+                margin-right: 4em;
+                object-fit: cover;
+            }
+            .i{
+                margin: 0 0 0 0;
+                background-color: rgb(15, 15, 81);
+                color: white;
+                display: flex;
+                gap: 10px;
+                margin-top: 20px;
+            }
+            .i img{
+                height: 9.5em;
+                width: 30em;
+                object-fit: cover;
+            }
+            .j{
+                display: flex;
+                margin-left: 40px;
+                gap: 70px;
+            }
+            .j img{
+                height: 6em;
+                width: 9em;
+                object-fit: cover;
+            }
+            .j img:hover{
+                transform: scale(1.4);
+                transition: all 1.4s ease-out;
+                box-shadow: 3px 3px #222222e1;
+            }
+            .marquee{
+    width:100%;
+    overflow:hidden;
+}
+
+.track{
+    display:flex;
+    gap:70px;
+    width:max-content;
+    animation:scroll 4s linear infinite;
+}
+
+.marquee:hover .track{
+    animation-play-state:paused;
+}
+
+.track img{
+    width:9em;
+    height:6em;
+    transition:.4s;
+}
+
+.track img:hover{
+    transform:scale(1.3);
+}
+
+@keyframes scroll{
+    from{
+        transform:translateX(0);
+    }
+    to{
+        transform:translateX(-50%);
+    }
+}       
+        .k{
+            background: url('file:///E:/VISHESH/OTHER/abstract.png');
+            height: 9em;
+            object-fit: cover;
+        }
+        .k h2{
+            text-align: center;
+            color: white;
+            font-weight: bold;
+            font-family:arial, sans-serif;
+        }
+        .k p{
+            margin-top: 15px;
+            text-align: center;
+            color: white;
+            font-weight: lighter;
+            font-family:arial, sans-serif;
+        }
+        .k button{
+            background-color: #fde406;
+            border: none;
+            border-radius: 3px 3px 3px 3px;
+            margin-left: 40em;
+            cursor: pointer;
+            height: 35px;
+            width: 9em;
+        }
+        .k button:hover{
+            transform: scale(1.3);
+            transition: all 0.6s ease;
+            box-shadow: 3px 3px 3px 3px #3737377c;
+        }
+        footer{
+            background-color: black;
+            display: flex;
+            
+        }
+        footer .l{
+            flex-direction: column;
+        }
+        .ab{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.6);
+    display:none;
+    justify-content:center;
+    align-items:center;
+}
+
+.cd{
+    width:700px;
+    background:#fff;
+    padding:30px;
+    border-radius:20px;
+}
+
+.cd h1{
+    color:#2563eb;
+}
+
+.cd p{
+    margin:15px 0;
+}
+
+.cd table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.cd th,
+.cd td{
+    border:1px solid #ccc;
+    padding:10px;
+    text-align:center;
+}
+
+.ef{
+    margin-top:20px;
+    background:#ef4444;
+    color:#fff;
+}
+
+    /* Only Glow Effect */
+    .glow{
+        animation: glowBlink 1.5s ease-in-out;
+    }
+    
+    @keyframes glowBlink{
+    
+        0%{
+            box-shadow:none;
+        }
+    
+        25%{
+            box-shadow:
+            0 0 10px #00bfff,
+            0 0 20px #00bfff,
+            0 0 40px #00bfff;
+        }
+    
+        50%{
+            box-shadow:none;
+        }
+    
+        75%{
+            box-shadow:
+            0 0 10px #00bfff,
+            0 0 20px #00bfff,
+            0 0 40px #00bfff;
+        }
+    
+        100%{
+            box-shadow:none;
+        }
+        }   
+        select{
+            margin-top: 10px;
+            margin-left: 2em;
+            cursor: pointer;
+            border-radius: 3px 3px 3px 3px;
+        }
+        
+        select:hover{
+            transform: scale(1.1);
+            transition: all 0.4s ease;
+            box-shadow: 3px 3px 3px 3px #37373767;
+            background-color: rgb(0, 0, 0);
+            color: white;
+        }
+        </style>
+
+    </head>
+    <body>
+        <header>
+            <p style="font-family: arial, sans-serif; font-size: 15px;"><i class="fa-solid fa-envelope"></i> mics221108@gmail.com</p>
+            <p style="margin-left: 30px;font-family: arial, sans-serif; font-size: 15px;">📞 +91 7897316677</p>
+            <p style="margin-left: 100px;font-family: arial, sans-serif;font-size: 15px;margin-left: 800px;">follow us on:</p>
+            <a href="https://www.instagram.com/meerajskill/"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" style="height: 70%;border-radius: 900px 900px 900px 900px;cursor: pointer;"></a>
+            <a href="https://www.youtube.com//@MeerajSkillHub" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/6/67/YouTube_Logo_June.png" style="height: 80%;border-radius: 900px 900px 900px 900px;cursor: pointer;"></a>
+        </header>
+        <main>
+            <section class="a">
+               <!-- <i class="fa-solid fa-user-graduate fa-2xl" style="color: rgb(23, 3, 82);"></i><h2>MEERAJ </h2><p>COMPUTER INSTITUTE</p>--><img src="file:///E:/VISHESH/VISHESH%20IMAGES/COMPUTER%20SKILL.png" style="height:70px;margin-right:450px;">
+               <button onclick="window.location.replace('#home')">HOME</button>
+               <button onclick="window.location.replace('#about')">ABOUT US</button>
+               <select onchange="
+                                let target=document.getElementById(this.value);
+
+                                if(target){
+                                
+                                    target.scrollIntoView({
+                                        behavior:'smooth',
+                                        block:'center'
+                                    });
+                                
+                                    target.classList.remove('glow');
+                                
+                                    void target.offsetWidth;
+                                
+                                    target.classList.add('glow');
+                                
+                                }">
+                <option value="" selected disabled>📚 Courses</option>
+                <option value="f1">ADCA</option>/* aise he saara karna hai aur sabse pahele ek course ka bhi de dena hai taki firstly dekh paye ki course hai ya samajha paye ki course yahi se start hoga 2. border hatana hai css se aur baki ko bhi connect karna hai with blink effect taki pata chal sake ki jo click kiya hai vo kahan hai. 3. align item ko centralise karna hai aur hover effect dekar pura karna hai (done)*/
+                <option value="f2">GRAPHIC DESIGNING</option>
+                <option value="f3">WEB DEVELOPMENT</option>
+                <option value="f4">ACCOUNTINGS</option>
+                <option value="f5">TYPING AND OTHER</option>
+
+
+                </select>
+               <button onclick="window.location.replace('#j')">GALLERY</button>
+               <button onclick="window.location.replace('#k')">ENROLL NOW</button>
+            </section>
+           <section class="b" id="p">
+    <p >📢 Admission Open | At Least Prices - Enroll Now !</p>
+    <button id="closeBtn">&times;</button>
+</section>
+
+<script>
+            const closeBtn = document.getElementById("closeBtn");
+            const p = document.getElementById("p");
+            closeBtn.onclick = function (){
+
+                p.style.display = "none";
+
+            }
+        </script>
+        <section class="c" id="home">
+            <br>
+            <br>
+                <p style="border: 1px solid white ;
+                border-radius: 3px 3px 3px 3px;
+                height:20px;
+                width: 180px;
+                color: rgb(255, 242, 217);
+                margin-left: 5em;
+                font-weight: bold;
+                font-family: arial,sans-serif;">SHAPE YOUR FUTURE</p>
+                <h1 style="
+                height:20px;
+                width: 300px;
+                color: white;
+                margin-left: 2em;
+                font-weight: bold;
+                font-family: arial,sans-serif;">LEARN TODAY</h1>
+                <h1 style="
+                height:20px;
+                width: 300px;
+                color: #caaf00;
+                margin-left: 2em;
+                font-weight: bold;
+                font-family: arial,sans-serif;">LEAD TOMORROW</h1>
+                <p style="
+                height:20px;
+                width: 400px;
+                color: white;
+                margin-left: 4em;
+                font-weight: lighter;
+                font-family: arial,sans-serif;">Join the best coaching institute and achieve your dreams with expert guidance and quality education.</p>
+                <button onclick="window.location.replace('#courses')">EXPLORE COURSES</button>
+                <button onclick="window.location.replace('#course')">CONTACT US</button>
+        </section>
+        <h2 style="text-align: center;color: rgb(0, 0, 65);">WHY CHOOSE US?</h2>
+    <section class="d">
+        <div class="e">
+            <img src="file:///E:/VISHESH/OTHER/c26d10c6-380a-4d19-b355-70c7935dcdfb.png" alt="">
+        </div>
+
+        <div class="e">
+            <img src="file:///E:/VISHESH/OTHER/trophyimage.png" alt="" style="height: 14em;">
+        </div>
+
+        <div class="e">
+            <img src="file:///E:/VISHESH/OTHER/ChatGPT%20Image%20Jul%2022,%202026,%2007_49_39%20AM.png" alt="" style="height: 14em;">
+        </div>
+        <div class="e">
+            <img src="file:///E:/VISHESH/OTHER/padhai%20wla%20baccha.png" alt="" style="height: 14em;">
+        </div>
+        
+    </section>
+     <h2 style="text-align: center;color: rgb(0, 0, 65);">OUR COURSES</h2>
+     <marquee scrollamount="0">
+     <section class="g" id="courses">
+        
+            <section class="g" id="courses">
+
+    <!-- ================= ADCA ================= -->
+
+    <div class="f" id="f1">
+
+        <h4>ADCA & BASICS</h4>
+
+        <p>Full preparation for ADCA,</p>
+
+        <p>Basic and ADFA</p>
+
+        <button onclick="sh('adca')">
+            VIEW DETAILS
+        </button>
+
+    </div>
+
+    <!-- ================= GRAPHIC ================= -->
+
+    <div class="f" id="f2">
+
+        <h4>GRAPHIC DESIGNING</h4>
+
+        <p>Include Adobe Photoshop ,</p>
+
+        <p> CorelDRAW</p>
+
+        <button onclick="sh('graphic')">
+            VIEW DETAILS
+        </button>
+
+    </div>
+
+    <!-- ================= WEB ================= -->
+
+    <div class="f" id="f3">
+
+        <h4>WEB DEVELOPMENT</h4>
+
+        <p>Include basic web designing like</p>
+
+        <p>HTML, CSS, JAVASCRIPT</p>
+
+        <button onclick="sh('web')">
+            VIEW DETAILS
+        </button>
+
+    </div>
+
+    <!-- ================= ACCOUNTING ================= -->
+
+    <div class="f" id="f4">
+
+        <h4>ACCOUNTINGS</h4>
+
+        <p>TALLY PRIME, TALLY ERP 9</p>
+
+        <p>are now available.</p>
+
+        <button onclick="sh('tally')">
+            VIEW DETAILS
+        </button>
+
+    </div>
+
+    <!-- ================= OTHER ================= -->
+
+    <div class="f" id="f5">
+
+        <h4>OTHER</h4>
+
+        <p>Other Courses like DCA, English </p>
+
+        <p> and Hindi Typing</p>
+
+        <button onclick="sh('other')">
+            VIEW DETAILS
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =================== SINGLE POPUP =================== -->
+
+<div id="pp" class="ab">
+
+    <div class="cd">
+
+        <h1 id="tt"></h1>
+
+        <table id="tb"></table>
+
+        <button class="ef" onclick="cl()" style="border: none;border-radius: 3px 3px 3px 3px;cursor: pointer;">
+            CLOSE
+        </button>
+
+    </div>
+
+</div>
+     </section>
+    </marquee>
+    <section class="h">
+        <img src="file:///E:/VISHESH/VISHESH%20IMAGES/22255.png" alt="">
+        <div class="1h" id="about">
+            <h2 style="color: rgb(0, 0, 65);margin-top: 2em;">ABOUT US</h2>
+            <p style="font-size: 25px;font-weight: lighter;font-family: arial,sans-serif;"><mark>" We are committed to providing quality education that helps students achieve their academic and career goals. Our experienced faculty focuses on concept-based learning, regular practice, and individual guidance to build confidence and improve performance. With a student-first approach, we strive to create a supportive learning environment where every learner can grow and succeed. "</mark></p>
+        </div>
+    </section>
+    <section class="i">
+        <img src="file:///C:/Users/MEERAJ/Desktop/VISHESH/OTHER/ChatGPT%20Image%20Jul%2024,%202026,%2007_55_25%20AM.png" alt="image">
+        <img src="c:\Users\MEERAJ\Desktop\VISHESH\OTHER\ChatGPT Image Jul 24, 2026, 07_53_39 AM.png" alt="image">
+        <img src="c:\Users\MEERAJ\Desktop\VISHESH\OTHER\ChatGPT Image Jul 24, 2026, 07_53_26 AM.png" alt="image">
+    </section>
+    <h2 style="color: rgb(0, 0, 99); text-align: center;font-family: arial,sans-serif;">OUR GALLERY</h2>
+        <section class="j" ><div class="marquee">
+            <div class="track" id="j">
+            <img src="file:///C:/Users/MEERAJ/Desktop/VISHESH/VISHESH%20IMAGES/certification1.png" alt="image">
+            <img src="file:///C:/Users/MEERAJ/Desktop/VISHESH/VISHESH%20IMAGES/certification.3.png" alt="image">
+            <img src="file:///C:/Users/MEERAJ/Desktop/VISHESH/VISHESH%20IMAGES/unnamed.1.jpg" alt="image">
+            <img src="file:///E:/VISHESH/OTHER/certification%20on%20gallery.png" alt="image">
+            <img src="file:///C:/Users/MEERAJ/Desktop/VISHESH/VISHESH%20IMAGES/certification2.png" alt="image">
+            <img src="file:///C:/Users/MEERAJ/Desktop/VISHESH/VISHESH%20IMAGES/.MEERAJ.COM.png" alt="image">
+            <img src="file:///C:/Users/MEERAJ/Desktop/VISHESH/VISHESH%20IMAGES/IMG%20MEERAJ.png" alt="image">
+            </div>
+        </div>
+        </section>
+        <section class="k" id="k">
+            <h2>READY TO ACHIEVE YOUR DREAM?</h2>
+            <p>Join Meeraj Institute Of Computer Skill Today !</p>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mics221108@gmail.com" target="_blank">
+            <button>ENROLL NOW</button></a>
+        </section>
+         
+    </main>
+    <footer>
+        <div class="l">
+        <img src="file:///E:/VISHESH/OTHER/meeraj%20institute.png" alt="" style="margin-top: 10px;margin-left: 15px;height: 9.5em;width: 10em;">
+        <p style="width: 200px;color: white;">We are committed to providing quality deucation and helping students achieve their dreams <br>
+             <h3 style="margin-top: 10px;margin-left: 15px;">
+            <a href="https://www.instagram.com/meerajskill/">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" style="height: 40px;border-radius: 900px 900px 900px 900px;cursor: pointer;"></a>
+            <a href="https://www.youtube.com//@MeerajSkillHub" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/67/YouTube_Logo_June.png" style="height: 40px;border-radius: 900px 900px 900px 900px;cursor: pointer;"></a>
+            </h3>
+            </p>
+        </div>
+            <hr color="white">
+            <div class="l" id="course">
+                <h2 style="color: white;margin-top: 10px;margin-bottom: 20px;font-family:arial,sans-serif;">CONTACT US</h2>
+                <i class="fa-light fa-at" style="color: rgb(255, 252, 252);"> mics221108@gmail.com</i><br><br>         
+                <i class="fa-solid fa-location-dot" style="color: rgb(255, 255, 255);"> Near hariharpur, B.L.W. road, Rohania Varanasi (221108)</i>
+            </div>
+            <hr color="white">
+            <div class="l">
+                <h2 style="color: white;margin-top: 10px;margin-bottom: 20px;font-family:arial,sans-serif;">LOCATION</h2>
+            <iframe
+    src="https://www.google.com/maps/embed?pb=!4v1753860000000!6m8!1m7!1sCAoSLEFGMVFpcE1XXXXXXXXXXXXXXXXXXXXXXXX!2m2!1d25.2894994!2d82.9342856!3f0!4f0!5f0.7820865974627469"
+    width="100%"
+    height="200"
+    style="border:0;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+        </div>
+    </footer>
+   <script>
+function sh(course){
+
+let title="";
+let content="";
+
+if(course=="adca"){
+
+title="ADCA & BASICS";
+
+content=`
+
+<table>
+
+<tr>
+<th>Subject</th>
+<th>Duration</th>
+</tr>
+
+<tr>
+<td>Computer Fundamentals</td>
+<td> 6 months</td>
+</tr>
+
+    <tr>
+    <td>ADCA</td>
+    <td> 6- 12 months</td>
+    </tr>
+
+    <tr>
+    <td>ADFA</td>
+    <td>6 - 12 Months</td>
+    </tr>
+
+    
+</table>
+
+`;
+
+}
+
+else if(course=="graphic"){
+
+title="GRAPHIC DESIGNING";
+
+content=`
+
+<table>
+
+<tr>
+<th>Software</th>
+<th>Duration</th>
+</tr>
+
+<tr>
+<td>Adobe Photoshop</td>
+<td> 3 Months</td>
+</tr>
+
+<tr>
+<td>CorelDRAW</td>
+<td> 3 Months</td>
+</tr>
+
+</table>
+
+`;
+
+}
+
+else if(course=="web"){
+
+title="WEB DEVELOPMENT";
+
+content=`
+
+<table>
+
+<tr>
+<th>Technology</th>
+<th>Duration</th>
+</tr>
+
+<tr>
+<td>HTML</td>
+<td>Until You Learn Completely</td>
+</tr>
+
+<tr>
+<td>CSS</td>
+<td>Until You Learn Completely</td>
+</tr>
+
+<tr>
+<td>JavaScript</td>
+<td>Until You Learn Completely</td>
+</tr>
+
+</table>
+
+`;
+
+}
+
+else if(course=="tally"){
+
+title="ACCOUNTING";
+
+content=`
+
+<table>
+
+<tr>
+<th>Course</th>
+<th>Duration</th>
+</tr>
+
+<tr>
+<td>Tally Prime</td>
+<td>3 Months</td>
+</tr>
+
+<tr>
+<td>Tally ERP 9</td>
+<td>3 Months</td>
+</tr>
+
+</table>
+
+`;
+
+}
+
+else if(course=="other"){
+
+title="OTHER COURSES";
+
+content=`
+
+<table>
+
+<tr>
+<th>Course</th>
+<th>Duration</th>
+</tr>
+
+<tr>
+<td>CET (Certificate in English Typing)</td>
+<td>3-6 months</td>
+</tr>
+
+<tr>
+<td>CHT (Certificate in Hindi Typing)</td>
+<td>3 - 6 Months</td>
+</tr>
+
+<tr>
+<td>DCA</td>
+<td>6 - 12 Months</td>
+</tr>
+
+</table>
+
+`;
+
+}
+
+document.getElementById("tt").innerHTML=title;
+
+document.getElementById("tb").innerHTML=content;
+
+document.getElementById("pp").style.display="flex";
+
+}
+
+function cl(){
+
+document.getElementById("pp").style.display="none";
+
+}
+
+document.getElementById("pp").addEventListener("click",function(){
+
+cl();
+
+});
+
+document.querySelector(".cd").addEventListener("click",function(e){
+
+e.stopPropagation();
+
+});
+</script>
+    </body>
+</html>
